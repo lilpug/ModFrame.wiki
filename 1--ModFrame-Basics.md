@@ -38,6 +38,8 @@ ModFrame uses the ViewData object to store flags that allow us to determine what
 
 In short within these “.cshtml” files and within either your **layout action filter** or **module controller action** a flag is set in the ViewData object to allow ModFrame to determine what links should be included in the current page load. 
 
+<br />
+
 ### Example
 
 **File:** Controllers\home.cs
