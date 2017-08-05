@@ -32,7 +32,7 @@ includes\
          header\*.cshtml
          footer\*.cshtml
 ```
-All “*.cshtml” files are automatically pulled in by ModFrame at runtime to every page which is using views.
+All “*.cshtml” files are automatically pulled in by ModFrame at runtime to every page which renders views.
 
 ModFrame uses the ViewData object to store flags that allow us to determine what page or layout is being used at runtime. By doing this we can then wrap our CSS and JS links to only specific pages or layouts.
 
