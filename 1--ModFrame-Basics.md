@@ -27,9 +27,9 @@ The following is a brief summary of what each of these folders achieves in ModFr
 <br />
 
 
-## The ModFrame Loader
+## The ModFrame Loader (optional)
 
-ModFrame comes with a built-in loader process to execute all functions within the loader class that have the required parameter. This is achieved with the help of using partial classes, by doing this it means you could have a loader file for each module and it will still get executed at the start of the application. The idea of this process is to typically help with loading caches and static variables into memory when the application is booting up for the first time.
+ModFrame comes with a built-in loader process to execute all functions within the "ModFrameLoader" class that have the "LoaderParameter" parameter. This is achieved with the help of using partial classes, by doing this it means you could have a loader file for each module and it will still get executed at the start of the application. The idea of this process is to typically help with loading caches and static variables into memory when the application is booting up for the first time.
 
 <br />
 
@@ -49,8 +49,29 @@ public partial class ModFrameLoader
 
 <br />
 
-## Extra ModFrame Routing
-coming soon...
+## Extra ModFrame Routing (optional)
+
+By default ModFrame uses the generic MVC routing but ModFrame does comes with a built-in route loader process which loads all the route functions within the "ModFrameRouting" class that have the "IRouteBuilder" parameter. This is achieved with the help of using partial classes, by doing this it means you could have multiple routing files throughout your project and they would still all get loaded at runtime. The idea of this process is to allow custom routing maps to be added into ModFrame if they are required.
+
+<br />
+
+The following code can be placed multiple times in any ".cs" files at any location within the project.
+
+**Note:** Please ensure you give the function a unique name for each entry.
+```C#
+public partial class ModFrameRouting
+{
+    public void AUniqueFunctionName(IRouteBuilder routes)
+    {
+        //Adds the generic mvc routing
+        routes.MapRoute
+            (
+                name: "default",
+                template: "{controller=Home}/{action=Index}/{id?}"
+            );
+    }
+}
+```
 
 <br />
 
