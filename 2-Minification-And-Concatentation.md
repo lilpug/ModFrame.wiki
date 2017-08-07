@@ -1,6 +1,6 @@
 ## How Do Files Get Exported?
 
-Modframe uses gulp file watchers and various gulp tasks to automate the process of minification and concatenation of all CSS and JS files in the Layouts, Modules and global folders, all the exported CSS and JS files are then placed into the “www\components” folder. 
+Modframe uses gulp file watchers and various gulp tasks to automate the process of minification and concatenation of all CSS and JS files in the layouts, modules and global folders, all the exported CSS and JS files are then placed into the “www\components” folder. 
 
 <br />
 
@@ -29,6 +29,29 @@ Exported Locations:
                     www\components\layouts\default\css\min.css
                     www\components\layouts\default\css\abc\min.css
 ```
+<br />
+
+## The plugins folder
+
+The plugins folder in the root directory stores additional JS and CSS files which might be required by your project, the folder itself has two main purposes, it allows you to create your own personalised plugin section and it allows you to add JS and CSS files which might not be within bower.
+
+The plugins folder structure consists of the following:-
+```
+plugins\
+         external\*.*
+         personal\
+                   {base personal plugin name}\js\*.js
+                   {base personal plugin name}\css\*.css
+```
+
+
+#### plugins\external
+All the content and folder structures inside this folder are synced directly to the "wwwroot\components\extra-plugins\n" folder.
+
+
+#### plugins\personal
+Holds additional sub directories which then contain the CSS and JS folders, by using this structure the files will be minified, concatenated and exported to the "wwwroot\components\extra-plugins\p" folder automatically by the Gulp tasks. The exported structure that is created is the same as the layouts, modules and global folders which can be seen in the "**How Do Files Get Exported?**" section above.
+
 <br />
 
 ## The Gulp Tasks
