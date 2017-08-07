@@ -6,6 +6,7 @@ The ModFrame environment is split into the following folders:
 * modules
 * ModFrame\config 
 * ModFrame\global 
+* plugins
 
 <br />
 
@@ -21,28 +22,7 @@ The following is a brief summary of what each of these folders achieves in ModFr
 
 **Global:** This is a single module but everything in it is applied globally to all modules and layouts.
 
-<br />
-
-## The plugins folder
-
-The plugins folder in the root directory stores additional JS and CSS files which might be required by your project, the folder itself has two main purposes, it allows you to create your own personalised plugin section and it allows you to add JS and CSS files which might not be within bower.
-
-The plugins folder structure consists of the following:-
-```
-plugins\
-         external\*.*
-         personal\
-                   {base personal plugin name}\js\*.js
-                   {base personal plugin name}\css\*.css
-```
-
-
-#### plugins\external
-All the content and folder structures inside this folder are synced directly to the "wwwroot\components\extra-plugins\n" folder.
-
-
-#### plugins\personal
-Holds additional sub directories which then contain the CSS and JS folders, by using this structure the files will be minified, concatenated and exported to the "wwwroot\components\extra-plugins\p" folder automatically by the Gulp tasks.
+**Plugins:** This stores additional external and internal JS and CSS files for the project.
 
 <br />
 
