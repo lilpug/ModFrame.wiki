@@ -26,6 +26,17 @@ The following is a brief summary of what each of these folders achieves in ModFr
 
 <br />
 
+
+## The ModFrame Loader
+coming soon...
+
+<br />
+
+## Extra ModFrame Routing
+coming soon...
+
+<br />
+
 ## The Includes Folder
 
 The layouts, modules and the global folder all have the "includes" folder structure in ModFrame. 
