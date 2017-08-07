@@ -28,7 +28,24 @@ The following is a brief summary of what each of these folders achieves in ModFr
 
 
 ## The ModFrame Loader
-coming soon...
+
+ModFrame comes with a built-in loader process to execute all functions within the loader class that have the required parameter. This is achieved with the help of using partial classes, by doing this it means you could have a loader file for each module and it will still get executed at the start of the application. The idea of this process is to typically help with loading caches and static variables into memory when the application is booting up for the first time.
+
+<br />
+
+The following code can be placed multiple times in any ".cs" files at any location within the project.
+
+**Note:** Please ensure you give the function a unique name for each entry.
+
+```C#
+public partial class ModFrameLoader
+{
+    public void AUniqueFunctionName(LoaderParameter temp)
+    {
+        //This code will be loaded when booting up for the first time.
+    }
+}
+```
 
 <br />
 
