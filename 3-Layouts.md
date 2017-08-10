@@ -1,4 +1,6 @@
-The Layouts folder is where all layouts are stored within ModFrame, its main purpose is to allow layouts to be self-contained. By default ModFrame comes with two different built-in layouts to help demonstrate how to switch between them. The "Default" layout in ModFrame is used on all Controllers and Actions that have views unless a different layouts action filter is supplied.
+## Layouts Folder
+
+The Layouts folder is where all layouts are stored within ModFrame, its main purpose is to allow layouts to be self-contained. By default ModFrame has a layout called "Default", this layout is used on all Controllers and Actions that have views unless a different layout is supplied for that Controller or Action.
 
 **Note: ModFrame layouts still follow the MVC principal and will not be pulled into a view which has the "Layout = null".**
 
