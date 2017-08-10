@@ -1,1 +1,109 @@
-coming soon
+The Layouts folder is where all layouts are stored within ModFrame, its main purpose is to allow layouts to be self-contained. By default ModFrame comes with two different built-in layouts to help demonstrate how to switch between them. The "Default" layout in ModFrame is used on all Controllers and Actions that have views unless a different layouts action filter is supplied.
+
+**Note: ModFrame layouts still follow the MVC principal and will not be pulled into a view which has the "Layout = null".**
+
+<br />
+
+## Structure
+
+A single ModFrame layout folder should consist of the following structure:-
+
+
+```
+Layouts\
+         NewLayout\
+                    css\*.css
+		    filter\filter.cs
+		    includes\
+			      header\*.cshtml
+			      footer\*.cshtml
+		    js\*.js
+		    views\*.cshtml
+```
+
+<br />
+
+The following is a brief description of what is required from each of the folders above:-
+
+
+**CSS:** The location where all the custom styles are stored.
+
+**JS:** The location where all the custom scripts are stored.
+
+**Filter:** The location where the layouts action filter is stored.
+
+**Includes:** The location where all the CSS and JS HTML includes are stored.
+
+**Views:** The location where all the ".cshtml" view files are stored.
+
+
+<br />
+
+## Filter
+
+The filter file in a layout folder is used to define an action filter that can then be used to change the layout in any modules within ModFrame.
+
+<br />
+
+### Filter Code
+
+The code for the action filter file should look like the following with the layoutName, includeNames and masterPageLocation parameters being modified to suit the layout:-
+
+
+```C#
+public static partial class ModFrameLayouts
+{
+    //This can be used on each controller to choose which menu to use
+    public class DefaultLayout : BaseLayout
+    {
+        public DefaultLayout()
+        {
+	    //Sets the name of the layout
+            layoutName = "Default Layout";
+
+            //Sets the includes ViewData name to use for this layouts include .cshtml files
+            includeNames = "defaultLayout";
+
+            //Sets the master layout page location
+            masterPageLocation = "~/layouts/default/views/main.cshtml";
+        }
+    }
+}
+```
+
+<br />
+
+### Controller Example
+
+The following example shows how to attach a particular layout to every action which returns a view in that controller.
+
+```C#
+[ModFrameLayouts.defaultLayout]
+public partial class ExampleController : MyController
+{
+    
+    [Route("")]   
+    public IActionResult Index()
+    {
+        ... 
+    }
+}
+```
+
+<br />
+
+### Action Example
+
+The following example shows how to attach a particular layout to a single action which returns a view.
+
+```C#
+public partial class ExampleController : MyController
+{
+    [ModFrameLayouts.defaultLayout]   
+    [Route("")]   
+    public IActionResult Index()
+    {
+        ... 
+    }
+}
+```
