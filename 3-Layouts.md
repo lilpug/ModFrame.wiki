@@ -50,7 +50,7 @@ The filter file in a layout folder is used to define an action filter that can t
 
 ### Filter Code
 
-The code for the action filter file should look like the following with the layoutName, includeNames and masterPageLocation parameters being modified to suit the layout:-
+The code for the action filter file should look like the following with the layoutName, includeViewDataName and masterPageLocation parameters being modified to suit the layout:-
 
 
 ```C#
@@ -65,7 +65,7 @@ public static partial class ModFrameLayouts
             layoutName = "Default Layout";
 
             //Sets the includes ViewData name to use for this layouts include .cshtml files
-            includeNames = "defaultLayout";
+            includeViewDataName = "defaultLayout";
 
             //Sets the master layout page location
             masterPageLocation = "~/layouts/default/views/main.cshtml";
