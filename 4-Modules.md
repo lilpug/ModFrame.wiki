@@ -77,3 +77,28 @@ The following is a brief description of what is required from each of the folder
 
 <br />
 
+## Views
+
+When creating a module view you might want to split it up into multiple ".cshtml" files. 
+
+You will need to use the **ModuleView()** function to include other ".cshtml" that are in the same module views directory.
+
+<br />
+
+### Normal ModuleView Example
+
+```cshtml
+@*Imports the .cshtml file in the module views directory *@
+@Html.ModuleView("Module Group Name Here", "Module Name Here", ".cshtml file here")
+```
+
+<br />
+
+### Model ModuleView Example
+
+```cshtml
+@*Imports the .cshtml file in the module views directory *@
+@Html.ModuleView("Module Group Name Here", "Module Name Here", ".cshtml file here", Model)
+```
+
+<br />
