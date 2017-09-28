@@ -89,9 +89,9 @@ The files folder can be used throughout ModFrames Modules, Layouts and Global fo
 
 ### Example File Folder Structure
 
-Real Path: Application Base/Modules/groupName/module/files/abc.png
+**Real Path:** Application Base/Modules/groupName/module/files/abc.png
 
-Synced Path: Application Base/wwwroot/files/Modules/groupName/module/files/abc.png
+**Synced Path:** Application Base/wwwroot/files/Modules/groupName/module/files/abc.png
 
 <br />
 
