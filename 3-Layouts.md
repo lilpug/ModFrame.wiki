@@ -21,6 +21,7 @@ Layouts\
 			      footer\*.cshtml
 		    js\*.js
 		    views\*.cshtml
+                    plugins.json
 ```
 
 <br />
@@ -30,16 +31,17 @@ The following is a brief description of what is required from each of the folder
 
 **CSS:** The location where all the custom styles are stored.
 
-**JS:** The location where all the custom scripts are stored.
-
 **Files:** The location where any files required in the layout are placed i.e. images etc.
 
 **Filter:** The location where the layouts action filter is stored.
 
 **Includes:** The location where all the CSS and JS HTML includes are stored.
 
+**JS:** The location where all the custom scripts are stored.
+
 **Views:** The location where all the ".cshtml" view files are stored.
 
+**Plugins.json:** The file where all any NPM and Bower plugin requirements are defined.
 
 <br />
 
