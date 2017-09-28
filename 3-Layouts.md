@@ -1,5 +1,3 @@
-# This page is still in development...
-
 ## Layouts Folder
 
 The Layouts folder is where all layouts are stored within ModFrame, its main purpose is to allow layouts to be self-contained. By default, ModFrame has a layout called "Default", this layout is used on all Controllers and Actions that have views unless a different layout is supplied. It is worth noting that all ModFrame layouts still follow the MVC principal and will not be pulled into a view which has the "@{Layout = null;}" specified.
@@ -112,4 +110,58 @@ public partial class ExampleController : MyController
         ... 
     }
 }
+```
+
+<br />
+
+## Extra Layout Functions (Optional)
+
+These built in functions could be helpful for any kind building a type of CMS system.
+
+<br />
+
+### GetLayouts
+
+This functions can be called by **ModFrame.GetLayouts()**.
+
+This function returns a dictionary of all the classes and their layout names that exist in ModFrame.
+
+<br />
+
+#### Example
+
+```C#
+Dictionary<string, string> layouts = ModFrame.GetLayouts();
+```
+
+<br />
+
+### ContainsLayoutFilter
+
+This function can be called by **ModFrame.ContainsLayoutFilter("layout filter path here").
+
+This function returns a boolean on whether it can find the layout filter path throughout all the layouts in ModFrame.
+
+<br />
+
+#### Example
+
+```C#
+bool check = ModFrame.ContainsLayoutFilter("ModFrameLayouts.DefaultLayout");
+```
+
+<br />
+
+### ContainsLayoutName
+
+This function can be called by **ModFrame.ContainsLayoutName("layout filter name here").
+
+This function returns a boolean on whether it can find the layout filter name throughout all the layouts in ModFrame.
+
+<br />
+
+#### Example
+
+```C#
+bool check = ModFrame.ContainsLayoutName("Default Layout");
 ```
