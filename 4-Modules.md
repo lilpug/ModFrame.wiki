@@ -2,12 +2,15 @@
 
 ## Module Groups
 
-In ModFrame modules are group by a parent folder, its main purpose is to ensure you can group core functionality that might require Models or caches being used in multiple modules that deal with similar functionality.
+In ModFrame modules are group by a parent folder, its main purpose is to ensure you can group core functionality that might require Models or caches being used in multiple modules.
+
+<br />
 
 ### Module Group Structure
 
 A ModFrame module group should consist of the following structure:-
 
+<br />
 
 ```
 Modules\
@@ -16,6 +19,8 @@ Modules\
                     moduleName2\
                     moduleName3\                                                   
 ```
+
+<br />
 
 ## Modules Folder
 
@@ -29,6 +34,7 @@ A module folder is designed to be used to develop your core functionality for yo
 
 A ModFrame module should consist of the following structure:-
 
+<br />
 
 ```
 Modules\
@@ -50,6 +56,7 @@ Modules\
 
 The following is a brief description of what is required from each of the folders and files above:-
 
+<br />
 
 **Controllers:** The location where the MVC controllers are stored for a module.
 
