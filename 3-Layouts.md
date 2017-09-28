@@ -138,7 +138,7 @@ Dictionary<string, string> layouts = ModFrame.GetLayouts();
 
 ### ContainsLayoutFilter
 
-This function can be called by **ModFrame.ContainsLayoutFilter("layout filter path here").
+This function can be called by **ModFrame.ContainsLayoutFilter("layout filter path here")**.
 
 This function returns a boolean on whether it can find the layout filter path throughout all the layouts in ModFrame.
 
@@ -154,7 +154,7 @@ bool check = ModFrame.ContainsLayoutFilter("ModFrameLayouts.DefaultLayout");
 
 ### ContainsLayoutName
 
-This function can be called by **ModFrame.ContainsLayoutName("layout filter name here").
+This function can be called by **ModFrame.ContainsLayoutName("layout filter name here")**.
 
 This function returns a boolean on whether it can find the layout filter name throughout all the layouts in ModFrame.
 
