@@ -31,7 +31,7 @@ Exported Locations:
 ```
 <br />
 
-## The plugins folder
+## The Plugins Folder
 
 The plugins folder in the root directory stores additional JS and CSS files which might be required by your project, the folder itself has two main purposes, it allows you to create your own personalised plugin section and it allows you to add JS and CSS files which might not be within bower.
 
@@ -51,6 +51,20 @@ All the content and folder structures inside this folder are synced directly to 
 
 #### plugins\personal
 Holds additional sub directories which then contain the CSS and JS folders, by using this structure the files will be minified, concatenated and exported to the "wwwroot\components\extra-plugins\p" folder automatically by the Gulp tasks. The exported structure that is created is the same as the layouts, modules and global folders which can be seen in the "**How Do Files Get Exported?**" section above.
+
+<br />
+
+## The Files Folder
+
+The files folder can be used throughout ModFrames Modules, Layouts and Global folders. When a files folder is used in ModFrame anything that is inside this folder is automatically synced to wwwroot/files folder structure. This allows you to group particular images or file downloads per Modules, Layouts and Global folders.
+
+<br />
+
+### Example File Folder Structure
+
+**Real Path:** Application Base/Modules/groupName/module/files/abc.png
+
+**Synced Path:** Application Base/wwwroot/files/Modules/groupName/module/files/abc.png
 
 <br />
 
