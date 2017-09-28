@@ -155,11 +155,20 @@ You will need to use the **LayoutView()** function to include other ".cshtml" th
 
 <br />
 
-### LayoutView Example
+### Normal LayoutView Example
 
 ```cshtml
 @*Imports the .cshtml file in the layout views directory *@
 @Html.LayoutView("Layout Folder Name Here", ".cshtml file here")
+```
+
+<br />
+
+### Model LayoutView Example
+
+```cshtml
+@*Imports the .cshtml file in the layout views directory *@
+@Html.LayoutView("Layout Folder Name Here", ".cshtml file here", Model)
 ```
 
 <br />
