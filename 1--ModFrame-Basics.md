@@ -81,6 +81,19 @@ public partial class HomeController : MyController
 
 <br />
 
+## The Files Folder
+
+The files folder can be used throughout ModFrames Modules, Layouts and Global folders. When a files folder is used in ModFrame anything that is inside this folder is automatically synced to wwwroot/files folder structure. This allows you to group particular images or file downloads per Modules, Layouts and Global folders.
+
+<br />
+
+### Example File Folder Structure
+
+Real Path: Application Base/Modules/groupName/module/files/abc.png
+
+Synced Path: Application Base/wwwroot/files/Modules/groupName/module/files/abc.png
+
+<br />
 
 ## The ModFrame Loader (optional)
 
