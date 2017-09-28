@@ -1,4 +1,4 @@
-#THIS IS STILL BEING WORKED ON!
+# THIS IS STILL BEING WORKED ON!
 
 
 ## Modules Folder
@@ -49,7 +49,7 @@ The following is a brief description of what is required from each of the folder
 
 **Views:** The location where all the ".cshtml" view files are stored.
 
-**Plugins.json:** The file where all any NPM and Bower plugin requirements are defined.
+**Plugins.json:** The file where any NPM and Bower plugin requirements are defined.
 
 
 <br />
