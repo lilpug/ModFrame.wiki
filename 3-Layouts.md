@@ -114,7 +114,7 @@ public partial class ExampleController : MyController
 
 <br />
 
-## Extra Layout Functions (Optional)
+## Extra Layout Functions (optional)
 
 These built in functions could be helpful for any kind building a type of CMS system.
 
