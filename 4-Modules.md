@@ -31,7 +31,7 @@ Modules\
 
 <br />
 
-The following is a brief description of what is required from each of the folders above:-
+The following is a brief description of what is required from each of the folders and files above:-
 
 
 **Controllers:** The location where all the MVC controllers are stored.
