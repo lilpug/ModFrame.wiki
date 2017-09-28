@@ -16,6 +16,7 @@ A single ModFrame layout folder should consist of the following structure:-
 Layouts\
          NewLayout\
                     css\*.css
+                    files\**
 		    filter\filter.cs
 		    includes\
 			      header\*.cshtml
@@ -32,6 +33,8 @@ The following is a brief description of what is required from each of the folder
 **CSS:** The location where all the custom styles are stored.
 
 **JS:** The location where all the custom scripts are stored.
+
+**Files:** The location where any files required in the layout are placed i.e. images etc.
 
 **Filter:** The location where the layouts action filter is stored.
 
