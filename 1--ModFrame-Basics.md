@@ -81,20 +81,6 @@ public partial class HomeController : MyController
 
 <br />
 
-## The Files Folder
-
-The files folder can be used throughout ModFrames Modules, Layouts and Global folders. When a files folder is used in ModFrame anything that is inside this folder is automatically synced to wwwroot/files folder structure. This allows you to group particular images or file downloads per Modules, Layouts and Global folders.
-
-<br />
-
-### Example File Folder Structure
-
-**Real Path:** Application Base/Modules/groupName/module/files/abc.png
-
-**Synced Path:** Application Base/wwwroot/files/Modules/groupName/module/files/abc.png
-
-<br />
-
 ## The ModFrame Loader (optional)
 
 ModFrame comes with a built-in loader process to execute all functions within the "ModFrameLoader" class that have the "LoaderParameter" parameter. This is achieved with the help of using partial classes, by doing this it means you could have a loader file for each module and it will still get executed at the start of the application. The idea of this process is to typically help with loading caches and static variables into memory when the application is booting up for the first time.
