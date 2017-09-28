@@ -151,7 +151,7 @@ This function brings in all the JS includes.
 
 When creating a layout view you might want to split it up into multiple ".cshtml" files. 
 
-You will need to use the following function to include other ".cshtml" that are in the same layout views directory.
+You will need to use the **LayoutView()** function to include other ".cshtml" that are in the same layout views directory.
 
 <br />
 
