@@ -152,7 +152,7 @@ It is also possible to use the global views folder for any kind of global partia
 
 ```cshtml
 @*Imports the .cshtml file in the global views directory *@
-@Html.GlobalView (".cshtml file here")
+@Html.GlobalView(".cshtml file here")
 ```
 <br />
 
@@ -160,7 +160,7 @@ It is also possible to use the global views folder for any kind of global partia
 
 ```cshtml
 @*Imports the .cshtml file in the global views directory *@
-@Html.GlobalView (".cshtml file here", Model)
+@Html.GlobalView(".cshtml file here", Model)
 ```
 
 <br />
