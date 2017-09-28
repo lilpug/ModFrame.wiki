@@ -116,6 +116,54 @@ public partial class ExampleController : MyController
 
 <br />
 
+## Required Header And Footer Functions
+
+When creating layouts, ModFrame needs two main functions to be included in the header and footer ".cshtml" files to ensure it can pull through all the dynamic CSS and JS links supplied throughout ModFrame.
+
+<br />
+
+### Header Function Example
+
+This function brings in all the CSS includes into the layout.
+
+<br />
+
+```
+@*Imports the header file*@
+@Html.ModFrameHeader()
+```
+
+<br />
+
+### Footer Function Example
+
+This function brings in all the JS includes.
+
+<br />
+
+```
+@*Imports the footer file*@
+@Html.ModFrameFooter()
+```
+<br />
+
+## Views
+
+When creating a layout view you might want to split it up into multiple ".cshtml" files. 
+
+You will need to use the following function to include other ".cshtml" that are in the same layout views directory.
+
+<br />
+
+### LayoutView Example
+
+```cshtml
+@*Imports the .cshtml file in the layout views directory *@
+@Html.LayoutView("Layout Folder Name Here", ".cshtml file here")
+```
+
+<br />
+
 ## Extra Layout Functions (optional)
 
 These built in functions could be helpful for any kind building a type of CMS system.
