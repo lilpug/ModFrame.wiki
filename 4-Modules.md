@@ -1,5 +1,3 @@
-# THIS IS STILL BEING WORKED ON!
-
 ## Module Groups
 
 In ModFrame modules are group by a parent folder, its main purpose is to ensure you can group core functionality that might require Models or caches being used in multiple modules.
