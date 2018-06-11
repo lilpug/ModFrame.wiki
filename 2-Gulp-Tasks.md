@@ -98,12 +98,6 @@ This task checks any old files and folders that are not required anymore in the 
 
 <br />
 
-### 4-MF-packages
-
-This task checks all the plugins.json files throughout ModFrame and updated NPM and Bower with any changes.
-
-<br />
-
-### 5-MF-files
+### 4-MF-files
 
 This task syncs all the file folders throughout ModFrames modules, layouts and global folders to the exported directory.
