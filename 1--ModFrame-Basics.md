@@ -81,55 +81,6 @@ public partial class HomeController : MyController
 
 <br />
 
-## Plugins.json
-
-ModFrame has "plugins.json" files throughout its layouts, modules and global folders. By including a plugins.json file the gulp tasks will automatically detect any changes and download or delete any changed library references in the Bower and NPM package managers.
-
-To add Bower and/or NPM libraries simply add them in the plugins.json files.
-
-<br />
-
-**Note: Any duplicate references from multiple "plugins.json" files will not cause any NPM or Bower errors as they will be merged.**
-
-<br />
-
-### Plugins.json structure
-
-```JSON
-{
-  "bower": {
-    "dependencies": {
-    }
-  },
-  "npm": {
-    "dependencies": {      
-    }
-  }
-}
-```
-
-<br />
-
-### Example Plugins.json File
-
-```JSON
-{
-  "bower": {
-    "dependencies": {
-        "jQuery": "2.2.4",
-        "jQuery-3.2.1": "jQuery#3.2.1"
-    }
-  },
-  "npm": {
-    "dependencies": {  
-        "gulp": "3.9.1"    
-    }
-  }
-}
-```
-
-<br />
-
 ## The ModFrame Loader (optional)
 
 ModFrame comes with a built-in loader process to execute all functions within the "ModFrameLoader" class that have the "LoaderParameter" parameter. This is achieved with the help of using partial classes, by doing this it means you could have a loader file for each module and it will still get executed at the start of the application. The idea of this process is to typically help with loading caches and static variables into memory when the application is booting up for the first time.
